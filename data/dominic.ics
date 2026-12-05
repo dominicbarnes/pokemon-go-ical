@@ -9,73 +9,8 @@ X-WR-TIMEZONE:US/Pacific
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:twilight-wishes-2026
-DTSTAMP:20261201T024854Z
-DTSTART:20261124T180000Z
-DTEND:20261201T040000Z
-SUMMARY:[Event] Twilight Wishes
-DESCRIPTION:See more details at
-  LeekDuck.com:\n\nhttps://leekduck.com/events/twilight-wishes-2026/
-URL:https://leekduck.com/events/twilight-wishes-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/twilight-wishes-
- 2026.jpg?v2
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:max-mondays-2026-11-30
-DTSTAMP:20261201T024854Z
-DTSTART:20261130T140000Z
-DTEND:20261201T050000Z
-SUMMARY:[Max Mondays] Dynamax Cryogonal during Max Monday
-DESCRIPTION:See more details at
-  LeekDuck.com:\n\nhttps://leekduck.com/events/max-mondays-2026-11-30/
-URL:https://leekduck.com/events/max-mondays-2026-11-30/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/max-battles-kant
- o.jpg
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:raidhour20261202
-DTSTAMP:20261201T024854Z
-DTSTART:20261203T020000Z
-DTEND:20261203T030000Z
-SUMMARY:[Raid Hour] Regidrago Raid Hour
-DESCRIPTION:See more details at
-  LeekDuck.com:\n\nhttps://leekduck.com/events/raidhour20261202/
-URL:https://leekduck.com/events/raidhour20261202/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pokemonspotlighthour2026-12-03
-DTSTAMP:20261201T024854Z
-DTSTART:20261204T020000Z
-DTEND:20261204T030000Z
-SUMMARY:[Pokémon Spotlight Hour] Wimpod Spotlight Hour (2× Transfer
-  Candy)
-DESCRIPTION:See more details at
-  LeekDuck.com:\n\nhttps://leekduck.com/events/pokemonspotlighthour2026-12-
- 03/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-03/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
- hour.jpg
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tropical-paradise-2026
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261201T180000Z
 DTEND:20261208T040000Z
 SUMMARY:[Event] Tropical Paradise
@@ -91,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-07
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261207T140000Z
 DTEND:20261208T050000Z
 SUMMARY:[Max Mondays] Dynamax Deino during Max Monday
@@ -107,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261209
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261210T020000Z
 DTEND:20261210T030000Z
 SUMMARY:[Raid Hour] Unannounced Raid Hour
@@ -122,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-10
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:[Pokémon Spotlight Hour] Starly Spotlight Hour (2× Catch
@@ -140,7 +75,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:december-communityday2026
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261212T220000Z
 DTEND:20261214T010000Z
 SUMMARY:[Community Day] December Community Day 2026
@@ -156,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-event-2026
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261208T180000Z
 DTEND:20261215T040000Z
 SUMMARY:[Event] Pokémon Champions Celebration Event 2026
@@ -174,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-14
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261214T140000Z
 DTEND:20261215T050000Z
 SUMMARY:[Max Mondays] Dynamax Eevee during Max Monday
@@ -190,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:[Raid Hour] Ho-Oh Raid Hour
@@ -205,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261212T010000Z
 DTEND:20261217T075900Z
 SUMMARY:[Event] Minior Showers: Geminids 2026
@@ -222,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:[Pokémon Spotlight Hour] Bergmite Spotlight Hour (2× Evolution
@@ -240,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261219T080000Z
 DTEND:20261220T075900Z
 SUMMARY:[Raid Day] Clone Special Raid Day
@@ -256,7 +191,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261221T140000Z
 DTEND:20261222T050000Z
 SUMMARY:[Max Mondays] Dynamax Alolan Sandshrew during Max Monday
@@ -272,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261224T020000Z
 DTEND:20261224T030000Z
 SUMMARY:[Raid Hour] Lugia Raid Hour
@@ -287,7 +222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261225T020000Z
 DTEND:20261225T030000Z
 SUMMARY:[Pokémon Spotlight Hour] Delibird Spotlight Hour (2× Catch XP)
@@ -303,16 +238,16 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:hatch-day-december-2026
-DTSTAMP:20261201T024854Z
+UID:chingling-hatch-day-2026
+DTSTAMP:20261205T172136Z
 DTSTART:20261226T190000Z
 DTEND:20261227T010000Z
-SUMMARY:[Event] Hatch Day
+SUMMARY:[Event] Chingling Hatch Day
 DESCRIPTION:See more details at
-  LeekDuck.com:\n\nhttps://leekduck.com/events/hatch-day-december-2026/
-URL:https://leekduck.com/events/hatch-day-december-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+  LeekDuck.com:\n\nhttps://leekduck.com/events/chingling-hatch-day-2026/
+URL:https://leekduck.com/events/chingling-hatch-day-2026/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -320,15 +255,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261222T180000Z
 DTEND:20261229T040000Z
 SUMMARY:[Event] Winter Holiday 2026
 DESCRIPTION:See more details at
   LeekDuck.com:\n\nhttps://leekduck.com/events/winter-holiday-2026/
 URL:https://leekduck.com/events/winter-holiday-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -336,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261228T140000Z
 DTEND:20261229T050000Z
 SUMMARY:[Max Mondays] Dynamax Magikarp during Max Monday
@@ -352,7 +287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261231T020000Z
 DTEND:20261231T030000Z
 SUMMARY:[Raid Hour] Tornadus (Therian Forme)\, Thundurus (Therian Forme)\,
@@ -368,7 +303,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270101T020000Z
 DTEND:20270101T030000Z
 SUMMARY:[Pokémon Spotlight Hour] Plusle and Minun Spotlight Hour (2×
@@ -386,7 +321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270102T220000Z
 DTEND:20270103T010000Z
 SUMMARY:[Community Day] January Community Day Classic
@@ -402,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20261229T180000Z
 DTEND:20270105T040000Z
 SUMMARY:[Event] New Year's 2027
@@ -418,7 +353,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270109T220000Z
 DTEND:20270110T010000Z
 SUMMARY:[Raid Day] Super Mega Raid Day
@@ -435,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20260925T170000Z
 DTEND:20270116T040000Z
 SUMMARY:[Research] adidas × Pokémon Timed Research
@@ -451,7 +386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270116T220000Z
 DTEND:20270117T010000Z
 SUMMARY:[Community Day] January Community Day
@@ -466,7 +401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270130T220000Z
 DTEND:20270131T010000Z
 SUMMARY:[Raid Day] Super Mega Raid Day
@@ -483,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270206T220000Z
 DTEND:20270207T010000Z
 SUMMARY:[Community Day] February Community Day
@@ -498,7 +433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270213T220000Z
 DTEND:20270214T010000Z
 SUMMARY:[Raid Day] Raid Day
@@ -514,16 +449,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261201T024854Z
-DTSTART:20270218T160000Z
-DTEND:20270221T155959Z
+DTSTAMP:20261205T172136Z
+DTSTART:20270219T010000Z
+DTEND:20270221T090000Z
 SUMMARY:[Pokémon GO Tour] Pokémon GO Tour: Alola - Kaohsiung 2027
 DESCRIPTION:See more details at
   LeekDuck.com:\n\nhttps://leekduck.com/events/pokemon-go-tour-alola-kaohsi
  ung-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-
+ kaohsiung-2027.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027
+DTSTAMP:20261205T172136Z
+DTSTART:20270219T090000Z
+DTEND:20270221T110000Z
+SUMMARY:[Pokémon GO Tour] Ultra Night at Pokémon GO Tour: Alola -
+  Kaohsiung 2027
+DESCRIPTION:See more details at
+  LeekDuck.com:\n\nhttps://leekduck.com/events/ultra-night-pokemon-go-tour-
+ alola-kaohsiung-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung
+ -2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-nigh
+ t-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -531,16 +487,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261201T024854Z
-DTSTART:20270219T080000Z
-DTEND:20270222T075959Z
+DTSTAMP:20261205T172136Z
+DTSTART:20270219T170000Z
+DTEND:20270222T010000Z
 SUMMARY:[Pokémon GO Tour] Pokémon GO Tour: Alola - Los Angeles 2027
 DESCRIPTION:See more details at
   LeekDuck.com:\n\nhttps://leekduck.com/events/pokemon-go-tour-alola-los-an
  geles-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alol
+ a-los-angeles-2027.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027
+DTSTAMP:20261205T172136Z
+DTSTART:20270220T020000Z
+DTEND:20270222T040000Z
+SUMMARY:[Pokémon GO Tour] Ultra Night at Pokémon GO Tour: Alola - Los
+  Angeles 2027
+DESCRIPTION:See more details at
+  LeekDuck.com:\n\nhttps://leekduck.com/events/ultra-night-pokemon-go-tour-
+ alola-los-angeles-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angel
+ es-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-ni
+ ght-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -548,16 +525,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20261201T024854Z
-DTSTART:20270227T080000Z
-DTEND:20270301T075959Z
+DTSTAMP:20261205T172136Z
+DTSTART:20270227T180000Z
+DTEND:20270301T020000Z
 SUMMARY:[Pokémon GO Tour] Pokémon GO Tour: Alola - Global 2027
 DESCRIPTION:See more details at
   LeekDuck.com:\n\nhttps://leekduck.com/events/pokemon-go-tour-alola-global
  -2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-glo
+ bal-2027.jpg
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -565,7 +543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270504T000000Z
 DTEND:20270509T065900Z
 SUMMARY:[Event] Minior Showers: Eta Aquariids 2027
@@ -582,7 +560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270729T000000Z
 DTEND:20270803T065900Z
 SUMMARY:[Event] Minior Showers: Southern Delta Aquariids 2027
@@ -600,7 +578,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261201T024854Z
+DTSTAMP:20261205T172136Z
 DTSTART:20270811T000000Z
 DTEND:20270816T065900Z
 SUMMARY:[Event] Minior Showers: Perseids 2027
@@ -609,6 +587,14 @@ DESCRIPTION:See more details at
  /
 URL:https://leekduck.com/events/minior-showers-perseids-2027/
 IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/minior-showers-2
+ 026.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
+ers-2
  026.jpg
 BEGIN:VALARM
 ACTION:DISPLAY
