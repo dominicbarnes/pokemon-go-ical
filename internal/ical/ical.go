@@ -2,6 +2,7 @@ package ical
 
 import (
 	"fmt"
+	"log/slog"
 	"time"
 
 	ical "github.com/arran4/golang-ical"
@@ -37,6 +38,20 @@ func GenerateICal(events []LeekDuckEvent, options GenerateICalOptions) (*ical.Ca
 			if exclude.Contains(event.Type) {
 				continue
 			}
+		}
+
+		// events without a schedule cannot be represented in a calendar
+		if event.Start == "" || event.End == "" {
+			slog.Warn("skipping event with missing start or end",
+				slog.String("id", event.ID),
+				slog.String("name", event.Name),
+				slog.String("type", event.Type),
+				slog.String("heading", event.Heading),
+				slog.String("link", event.Link),
+				slog.String("start", event.Start),
+				slog.String("end", event.End),
+			)
+			continue
 		}
 
 		startAt, err := parseLeekDuckEventTime(event.Start, options.TZ)
