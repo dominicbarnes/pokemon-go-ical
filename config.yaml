@@ -1,5 +1,5 @@
 dominic:
-  timezone: US/Pacific
+  timezone: US/Central
   include:
     - event
     - raid-hour
